@@ -1,0 +1,31 @@
+[
+  {
+    "_id": "m1",
+    "title": "Admissions Open for Session 2026-2027",
+    "content": "Registration forms for nursery to class IX are available now. Please apply online or visit the school reception desk.",
+    "date": "2026-06-11T12:06:45.685Z",
+    "imageUrl": "https://images.unsplash.com/photo-1577896851231-70ef18881754?auto=format&fit=crop&w=600&q=80"
+  },
+  {
+    "_id": "m2",
+    "title": "Annual Science & Art Exhibition on June 20",
+    "content": "Students are invited to display their creative and scientific models. Parents are welcome to attend from 9:00 AM to 1:00 PM.",
+    "date": "2026-06-09T12:06:45.685Z",
+    "imageUrl": "https://images.unsplash.com/photo-1564069114553-7215e1ff1890?auto=format&fit=crop&w=600&q=80"
+  },
+  {
+    "_id": "m3",
+    "title": "Fit India Movement Week Celebrations",
+    "content": "Our school is hosting yoga, athletics, and nutritional counseling sessions all week to encourage active living.",
+    "date": "2026-06-06T12:06:45.685Z",
+    "imageUrl": "https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?auto=format&fit=crop&w=600&q=80"
+  },
+  {
+    "_id": "2fx5rxr",
+    "createdAt": "2026-06-11T12:14:03.061Z",
+    "date": "2026-06-11T12:14:03.061Z",
+    "title": "Test Announcement",
+    "content": "This is a test announcement content.",
+    "imageUrl": ""
+  }
+]

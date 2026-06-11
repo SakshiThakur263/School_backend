@@ -1,0 +1,11 @@
+[
+  {
+    "_id": "sono64q",
+    "createdAt": "2026-06-11T12:10:11.472Z",
+    "date": "2026-06-11T12:10:11.472Z",
+    "name": "Jane Doe",
+    "email": "janedoe@example.com",
+    "phone": "9876543210",
+    "message": "Hello, testing the enquiry form in fallback mode."
+  }
+]

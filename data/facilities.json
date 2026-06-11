@@ -1,0 +1,38 @@
+[
+  {
+    "_id": "f1",
+    "name": "Modern Science & Computer Labs",
+    "description": "State-of-the-art computer labs with high-speed internet and advanced physics, chemistry, and biology labs for hands-on experiments.",
+    "imageUrl": "https://images.unsplash.com/photo-1562774053-701939374585?auto=format&fit=crop&w=600&q=80"
+  },
+  {
+    "_id": "f2",
+    "name": "Rich Library System",
+    "description": "A vast collection of reference books, educational journals, encyclopedia, fiction, and e-learning resources for all age groups.",
+    "imageUrl": "https://images.unsplash.com/photo-1521587760476-6c12a4b040da?auto=format&fit=crop&w=600&q=80"
+  },
+  {
+    "_id": "f3",
+    "name": "Smart Classrooms",
+    "description": "Equipped with high-definition projectors, interactive smartboards, and modern audio-visual systems to make learning immersive.",
+    "imageUrl": "https://images.unsplash.com/photo-1427504494785-3a9ca7044f45?auto=format&fit=crop&w=600&q=80"
+  },
+  {
+    "_id": "f4",
+    "name": "Sports Academy & Playground",
+    "description": "Expansive outdoor playfield with facilities for football, basketball, cricket, track events, and specialized training coaches.",
+    "imageUrl": "https://images.unsplash.com/photo-1546519638-68e109498ffc?auto=format&fit=crop&w=600&q=80"
+  },
+  {
+    "_id": "f5",
+    "name": "Music, Art & Dance Rooms",
+    "description": "Dedicated spaces to nurture artistic talents and creativity under the guidance of skilled faculty mentors.",
+    "imageUrl": "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&w=600&q=80"
+  },
+  {
+    "_id": "f6",
+    "name": "Healthcare & Emergency Clinic",
+    "description": "A clean, safe medical room staffed with qualified caretakers to attend to students' healthcare needs and emergency first-aid.",
+    "imageUrl": "https://images.unsplash.com/photo-1505751172876-fa1923c5c528?auto=format&fit=crop&w=600&q=80"
+  }
+]
