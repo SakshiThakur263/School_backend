@@ -1,4 +1,16 @@
 const mongoose = require('mongoose');
+const dns = require('dns');
+
+// DNS server override to resolve local DNS querySrv loopback issue on Windows
+try {
+  const servers = dns.getServers();
+  if (servers.length === 1 && servers[0] === '127.0.0.1') {
+    dns.setServers(['8.8.8.8', '1.1.1.1']);
+    console.log('Local DNS loopback detected. Overrode Node.js DNS servers to Google and Cloudflare.');
+  }
+} catch (err) {
+  // Ignore DNS configuration errors
+}
 
 let useFallback = false;
 
